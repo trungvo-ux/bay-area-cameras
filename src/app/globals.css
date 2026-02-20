@@ -1,0 +1,48 @@
+@import "mapbox-gl/dist/mapbox-gl.css";
+
+:root {
+  --gray-1000: #171717;
+  --gray-900: #666666;
+  --gray-800: #7d7d7d;
+  --gray-700: #8c8c8c;
+  --gray-600: #a8a8a8;
+  --gray-500: #c9c9c9;
+  --gray-300: #e5e5e5;
+  --amber-800: #ff990a;
+  --red-700: #e5484d;
+  --red-600: #f87275;
+  --overlay-100: rgba(0, 0, 0, 0.05);
+  --surface-900: rgba(45, 45, 45, 0.9);
+  --surface-800: rgba(66, 66, 66, 0.9);
+  --surface-850: rgba(45, 45, 45, 0.85);
+  --surface-700: rgba(255, 255, 255, 0.08);
+  --surface-600: rgba(255, 255, 255, 0.1);
+  --surface-500: rgba(255, 255, 255, 0.2);
+  --text-primary: #ffffff;
+  --text-muted: #c9c9c9;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--gray-1000);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
